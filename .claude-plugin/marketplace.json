@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "automaticworx",
+      "name": "automatic-works-business",
       "source": "./"
     }
   ]

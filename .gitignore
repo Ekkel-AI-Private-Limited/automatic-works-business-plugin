@@ -1,9 +1,0 @@
-.DS_Store
-node_modules/
-dist/
-*.log
-.env
-.env.*
-!.env.example
-*.zip
-.claude/settings.local.json

@@ -1,7 +1,7 @@
 {
-  "name": "automaticworx",
-  "displayName": "AutomatiCworX",
-  "version": "0.1.0",
+  "name": "automatic-works-business",
+  "displayName": "Automatic Works Business",
+  "version": "0.1.1",
   "description": "Manage AutomatiCworX agents, flows, OpenUI widgets, and conversations from Claude.",
   "author": {
     "name": "Ekkel AI",
