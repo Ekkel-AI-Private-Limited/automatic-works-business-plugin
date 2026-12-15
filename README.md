@@ -1,10 +1,10 @@
-# AutomatiCworX for Claude
+# Automatic Works Business
 
-Connect Claude to AutomatiCworX (AWX) through the AWX MCP server. The plugin adds skills for managing web bots, agent prompts, conversation flows, OpenUI widgets, and chat threads, plus a tool that lets Claude chat with AWX AI and use the reply in the rest of the conversation.
+Connect Claude to Automatic Works Business through the AWX MCP server. The plugin adds skills for managing web bots, agent prompts, conversation flows, OpenUI widgets, and chat threads, plus a tool that lets Claude chat with AWX AI and use the reply in the rest of the conversation.
 
 ## Requirements
 
-- An AutomatiCworX account with access to an organization.
+- An Automatic Works Business account with access to an organization.
 - Claude, Claude Code, or Cowork with plugin and MCP support.
 - Network access to `https://app.automaticworx.com`.
 
